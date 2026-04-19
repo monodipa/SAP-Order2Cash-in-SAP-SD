@@ -20,16 +20,16 @@ Post Goods Issue (VL02N)
 Billing / Invoice Creation (VF01)
 Payment Receipt (F-28)
 
-Each step is interconnected, ensuring full traceability within SAP
+Each step is interconnected, ensuring full traceability within SAP.
 
 SAP Modules Involved:
-SAP SD (Sales & Distribution)
+1.SAP SD (Sales & Distribution)
 Sales orders, pricing, delivery, billing
-SAP FI (Financial Accounting)
+2.SAP FI (Financial Accounting)
 Accounts receivable, payment processing
-SAP MM (Material Management)
+3.SAP MM (Material Management)
 Inventory and material data
-SAP CO (Controlling)
+4.SAP CO (Controlling)
 Cost tracking and profitability
 
 Detailed Process Description:
@@ -51,11 +51,11 @@ Creates accounting entries (COGS vs Inventory)
 
 7. Billing
 Generates invoice
-Creates Accounts Receivable entry
+Creates Accounts Receivable entry.
 
 9. Payment
 Clears customer dues
 Completes revenue cycle
 
 
-Full execution flow with SAP document numbers is included in the report
+Full execution flow with SAP document numbers is included in the report.
